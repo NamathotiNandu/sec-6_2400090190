@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakery Website</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    nav{position:fixed;top:0;width:100%;background:#8d4a3f;color:#fff;
+        display:flex;justify-content:space-between;align-items:center;
+        padding:10px 20px}
+    nav ul{list-style:none;display:flex;gap:15px}
+    nav a{color:#fff;text-decoration:none}
+    .slideshow{margin-top:60px;height:300px;overflow:hidden}
+    .slides{display:flex;width:300%;animation:slide 9s infinite}
+    .slides div{width:100%}
+    .slides img{width:100%;height:300px;object-fit:cover}
+    @keyframes slide{
+        0%,30%{transform:translateX(0)}
+        33%,63%{transform:translateX(-100%)}
+        66%,96%{transform:translateX(-200%)}
+        100%{transform:translateX(0)}
+    }
+    section{text-align:center;padding:20px}
+    footer{text-align:center;padding:10px;background:#eee}
+    @media(max-width:768px){
+        nav{flex-direction:column}
+        nav ul{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>Bakery</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="slideshow">
+    <div class="slides">
+      <div><img src="cake1.jpg" alt="Cake 1"></div>
+      <div><img src="cake2.jpg" alt="Cake 2"></div>
+      <div><img src="cake3.jpg" alt="Cake 3"></div>
+    </div>
+  </div>
+
+  <section>
+    <h1>Welcome to Our Bakery</h1>
+    <p>Delicious cakes, breads, and pastries baked fresh every day.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Local Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
